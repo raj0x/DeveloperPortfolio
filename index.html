@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Raj Gupta - first-year Computer Science student and developer portfolio.">
+  <title>Raj Gupta | Developer Portfolio</title>
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --paper: #fffefa;
+      --ink: #252522;
+      --muted: #68675f;
+      --line: #e6e1d7;
+      --accent: #bd5c36;
+      --accent-soft: #f6e8df;
+      --radius: 18px;
+      --shadow: 0 12px 34px rgba(43, 37, 29, .06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    a:hover { color: var(--accent); }
+    .wrap { width: min(100% - 36px, 980px); margin: 0 auto; }
+    .topbar { padding: 22px 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: .92rem; color: var(--muted); }
+    nav a { text-decoration: none; }
+    .hero { padding: 76px 0 64px; }
+    .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; font-weight: 800; }
+    h1 { font-size: clamp(2.6rem, 7vw, 5.2rem); line-height: 1.02; letter-spacing: -.07em; margin: 14px 0 20px; max-width: 760px; }
+    .lead { color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); max-width: 650px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { display: inline-block; border-radius: 999px; padding: 11px 18px; font-weight: 700; text-decoration: none; border: 1px solid var(--line); background: var(--paper); }
+    .button.primary { background: var(--ink); border-color: var(--ink); color: white; }
+    section { padding: 36px 0; }
+    .section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
+    .section-head h2 { margin: 0; font-size: 1.65rem; letter-spacing: -.04em; }
+    .section-head span { color: var(--muted); font-size: .86rem; }
+    .panel, .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .panel { padding: 26px; }
+    .panel p { margin: 0; color: var(--muted); max-width: 800px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { padding: 7px 12px; background: var(--accent-soft); color: #783d27; border-radius: 999px; font-size: .9rem; font-weight: 650; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card { padding: 22px; }
+    .card h3 { margin: 0 0 8px; }
+    .card p { margin: 0 0 15px; color: var(--muted); }
+    .card .meta { color: var(--accent); font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; }
+    footer { border-top: 1px solid var(--line); margin-top: 44px; padding: 24px 0 36px; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 650px) {
+      .topbar { align-items: flex-start; flex-direction: column; }
+      .hero { padding-top: 48px; }
+      .grid { grid-template-columns: 1fr; }
+      nav { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Raj Gupta home">RG<span style="color:var(--accent)">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="eyebrow">B.Tech CSE · K.R. Mangalam University · Batch: UPDATE_BATCH</div>
+        <h1>Hi, I'm Raj.<br>I'm learning to build useful things.</h1>
+        <p class="lead">A first-year Computer Science student focused on programming fundamentals, web development, and becoming a better problem solver - one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button" href="https://github.com/raj0x" target="_blank" rel="noopener">GitHub profile</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-head"><h2>About me</h2><span>01 / Introduction</span></div>
+        <div class="panel">
+          <p>I'm Raj Gupta, a first-year B.Tech Computer Science and Engineering student at K.R. Mangalam University. I'm currently strengthening my C++ and Python fundamentals while learning HTML, CSS, Git, GitHub, and Linux. I enjoy learning by building small projects, documenting what I learn, and improving through practice.</p>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head"><h2>Skills</h2><span>02 / Currently learning</span></div>
+        <div class="skills">
+          <span class="skill">C++ fundamentals</span><span class="skill">Python fundamentals</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">Linux CLI</span><span class="skill">Bash basics</span><span class="skill">JSON & REST API basics</span>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-head"><h2>Projects</h2><span>03 / Selected work</span></div>
+        <div class="grid">
+          <article class="card">
+            <div class="meta">CS Fundamentals Capstone</div>
+            <h3>DeveloperPortfolio</h3>
+            <p>A student developer portfolio documenting Linux commands, Bash automation, GitHub workflows, REST API interaction, a learning roadmap, and a personal website.</p>
+            <a href="https://github.com/raj0x/DeveloperPortfolio" target="_blank" rel="noopener">View repository ↗</a>
+          </article>
+          <article class="card">
+            <div class="meta">Python project</div>
+            <h3>TaskTrack</h3>
+            <p>A Python capstone project focused on task management and basic productivity analysis.</p>
+            <a href="https://github.com/raj0x/TaskTrack-Python-Capstone" target="_blank" rel="noopener">View repository ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-head"><h2>Contact</h2><span>04 / Connect</span></div>
+        <div class="panel">
+          <p>For projects, collaboration, or learning opportunities, find me through these profiles.</p>
+          <div class="contact-links">
+            <a href="https://github.com/raj0x" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="UPDATE_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>© <span id="year"></span> Raj Gupta · Built with HTML and CSS.</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
