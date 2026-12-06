@@ -1,0 +1,59 @@
+DeveloperPortfolio - Linux command outputs
+Captured: 2026-12-06 14:35:45 UTC
+
+===== ls -la ~ =====
+total 48
+drwxr-x---  8 raj  raj  4096 Dec  6 14:28 .
+drwxr-xr-x  3 root root 4096 Dec  6 10:23 ..
+-rw-------  1 raj  raj   130 Dec  6 10:34 .bash_history
+-rw-r--r--  1 raj  raj   220 Dec  6 10:23 .bash_logout
+-rw-r--r--  1 raj  raj  3771 Dec  6 10:23 .bashrc
+drwxr-x---  4 raj  raj  4096 Dec  6 10:23 .cache
+drwxr-x---  3 raj  raj  4096 Dec  6 10:23 .config
+-rw-rw-r--  1 raj  raj     0 Dec  6 10:23 .motd_shown
+-rw-r--r--  1 raj  raj   807 Dec  6 10:23 .profile
+drwxr-xr-x 11 raj  raj  4096 Dec  4 06:29 DeveloperPortfolio
+drwxr-xr-x  2 raj  raj  4096 Dec  6 10:34 Downloads
+drwxr-xr-x  3 raj  raj  4096 Dec  6 10:38 developer-portfolio
+drwxr-xr-x  3 raj  raj  4096 Dec  6 10:47 starter
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24760 15784 ?        Ss   13:27   0:02 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  13:27   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   13:27   0:00 init-watcher
+root           9  0.0  0.0   5276  2908 hvc0     Sl+  13:27   0:03 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          62  0.0  0.1  50456 17064 ?        S<s  13:28   0:00 /usr/lib/systemd/systemd-journald
+systemd+      96  0.0  0.1  22416 14480 ?        Ss   13:28   0:00 /usr/lib/systemd/systemd-resolved
+root         106  0.0  0.1  34952 12252 ?        Ss   13:28   0:03 /usr/lib/systemd/systemd-udevd
+root         132  0.0  0.0   2888  2012 ?        Ss   13:28   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         133  0.0  0.0   4472  3120 ?        Ss   13:28   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+rootfs          5.7G  3.4M  5.7G   1% /init
+none            5.7G     0  5.7G   0% /dev/shm
+none            5.7G  572K  5.7G   1% /run
+none            5.7G     0  5.7G   0% /run/lock
+none            5.7G   88K  5.7G   1% /run/user
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+drivers         350G  197G  154G  57% /usr/lib/wsl/drivers
+none            5.7G     0  5.7G   0% /usr/lib/wsl/lib
+none            5.7G  4.0K  5.7G   1% /mnt/wsl
+none            5.7G  104K  5.7G   1% /mnt/wslg/versions.txt
+none            5.7G  104K  5.7G   1% /mnt/wslg/doc
+none            5.7G     0  5.7G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+tmpfs           5.7G     0  5.7G   0% /tmp
+C:\             350G  197G  154G  57% /mnt/c
+D:\             304G   32G  273G  11% /mnt/d
+F:\             300G  152G  149G  51% /mnt/f
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       612Mi        10Gi       4.2Mi       563Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
