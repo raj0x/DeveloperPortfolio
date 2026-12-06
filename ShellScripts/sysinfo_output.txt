@@ -1,0 +1,16 @@
+==========================================
+Student: Raj Gupta
+Roll Number: 2601010218
+Date: 2026-12-06
+==========================================
+CPU Model: AMD Ryzen AI 7 350 w/ Radeon 860M
+Number of Cores: 8
+Total Memory: 11Gi
+Used Memory: 621Mi
+
+Top 3 processes by CPU usage:
+   3393 bash            12.5
+      9 init             0.1
+    106 systemd-udevd    0.0
+
+Report generated successfully.
